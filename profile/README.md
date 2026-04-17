@@ -1,3 +1,3 @@
-# Obsydian
+# Opereit
 
-Website: [https://obsydianai.com](https://obsydianai.com)
+Website: [https://opereit.ai](https://opereit.ai)
